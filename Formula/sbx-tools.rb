@@ -1,28 +1,28 @@
 class SbxTools < Formula
   desc "Run AI coding agents in Docker Sandboxes with the config you already have"
   homepage "https://github.com/ricardodantas/sbx-tools"
-  version "1.5.0"
+  version "1.5.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "abf1e0ced702035a2db64a4b5686714d6649272f898a1e1a2143ec2c2d45bd03"
+      sha256 "d64b6f4e62f7c3489367f64835c8868241d7fded21f4148e47d61323ea8e4b89"
     end
     on_intel do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "b6eafb6d9ec3e4561f1104d3e854be706067620f7c282b3ba9919af1ad15c2f7"
+      sha256 "cd4fcaf9435e845a7084d7851f9bb7f7d6c07617adc710b4646281d9f28c39fd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "454de1fd4384fec15a0bc69d12def4c024509e2f25d8b32f9d848d54cd52fb77"
+      sha256 "197b8a42edbc022c104caa22021eae6c3ab55119e33857351e20e44b26364e19"
     end
     on_intel do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8679eb38d445d1d30950ae6fb933947ea7bc87a6f0119e9c9310bfabaee00a68"
+      sha256 "2716f1017c1173f91fff58b73d5372aa161f496cc4e814d3a84028a4b3517d1c"
     end
   end
 
