@@ -1,28 +1,28 @@
 class SbxTools < Formula
   desc "Run the omp and agy Docker Sandboxes templates with your host agent config"
   homepage "https://github.com/ricardodantas/sbx-tools"
-  version "1.1.0"
+  version "1.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "1715f515698e9cdcb73660785d2f302ccb27d295ea0db2a485c9fc846cfa5c6a"
+      sha256 "e3f61a8ded1527a7c22a9d762380e7c5d80659583f5e79a951244e1e74a2b48d"
     end
     on_intel do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "a77908bf13aeb8e817d04bbb5e62408fff9fc593570b5570cc30e6adaff48497"
+      sha256 "f13566063ce6d83f3bccb7d755ec22d05d5a4626b766e8a7cefae78bd98170d9"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6a6664fc4bde4b6cee778b7ef3c810990a1e23939637d8fe3bc369bde133d5bc"
+      sha256 "20b65f2ea3c1f7af45bcaab7790d2c6109ea8a1504de60a3befb4ec387c43fb1"
     end
     on_intel do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d7d3a0b47945b8fbb88eb410f2fdf9276a4b216f59e88af60723b0aab2bf1ca2"
+      sha256 "b92e819c601a1ad3f0285d3f80be39be839be5e2cb02545ff0bfa478bfe08ad0"
     end
   end
 
