@@ -1,28 +1,28 @@
 class SbxTools < Formula
-  desc "Run the omp and agy Docker Sandboxes templates with your host agent config"
+  desc "Run AI coding agents in Docker Sandboxes with the config you already have"
   homepage "https://github.com/ricardodantas/sbx-tools"
-  version "1.2.0"
+  version "1.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "e3f61a8ded1527a7c22a9d762380e7c5d80659583f5e79a951244e1e74a2b48d"
+      sha256 "01a4f516baab2a164034adfacaf3ed7cca835fb56ae64489939e76ebf4681c83"
     end
     on_intel do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "f13566063ce6d83f3bccb7d755ec22d05d5a4626b766e8a7cefae78bd98170d9"
+      sha256 "b5fd5b97d1f20a9e4f2072cdf45a18523313ad762c3f3c83e10fa499986a8705"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "20b65f2ea3c1f7af45bcaab7790d2c6109ea8a1504de60a3befb4ec387c43fb1"
+      sha256 "af681af260dddf46cbda719848b6885dce5306e41245f48f6decccbb21e098ce"
     end
     on_intel do
       url "https://github.com/ricardodantas/sbx-tools/releases/download/cli-v#{version}/sbx-tools-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b92e819c601a1ad3f0285d3f80be39be839be5e2cb02545ff0bfa478bfe08ad0"
+      sha256 "a8150bf1e4075fdded130621d26677d376665b0ec9807b7b69974a5a296bc977"
     end
   end
 
@@ -32,8 +32,9 @@ class SbxTools < Formula
 
   def caveats
     <<~EOS
-      To make `sbx run omp` and `sbx run agy` work, add to your shell rc:
-        eval "$(sbx-tools shell-init)"
+      Finish with one command. It adds the `sbx run omp` hook to your shell
+      rc and allows the sbx-tools images in sbx (safe to re-run):
+        sbx-tools setup
     EOS
   end
 
